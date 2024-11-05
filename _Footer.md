@@ -1,1 +1,1 @@
-Travet Tales
+Travel Tales
