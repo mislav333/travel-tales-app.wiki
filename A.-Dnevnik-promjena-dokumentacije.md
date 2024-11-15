@@ -29,6 +29,6 @@
 |2.7|Prepravio stranicu "Specifikacija zahtjeva sustava" i dodao nove atribute u tablicu "AspNetUsers"|Mark Sarić|13.11.2024.|
 |2.8|Dodao obrazac uporabe 16 i dijagram baze podataka, popravio obrazac uporabe 4 i gramatičke pogreške, u devdocs dodao novi obrazac uporabe i subfolder za bazu podataka i dijagram baze podataka |Mark Sarić|14.11.2024.|
 |2.9|Modificirao sam "Repository-cd" dijagram razreda te dodao opise sekvencijskih dijagrama i dijagrama razreda na odgovarajuća mjesta u Wiki|Jakov Vlahović|14.11.2024.|
-|3.0|U devdocs dodao imena dijagramima obrazaca uporabe|Mark Sarić|15.11.2024.|
+|3.0|U devdocs dodao imena dijagramima obrazaca uporabe te obrazloženje ne korištenja alternativna arhitekture|Mark Sarić|15.11.2024.|
 |3.1|Modificirao sam "README.md"|Mislav Hlupić|15.11.2024.|
 |3.2|U devdocs dodao imena sekvencijskih dijagrama i dijagrama razreda|Jakov Vlahović|15.11.2024.|
