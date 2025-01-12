@@ -32,3 +32,4 @@
 |3.0|U devdocs dodao imena dijagramima obrazaca uporabe te obrazloženje ne korištenja alternativna arhitekture|Mark Sarić|15.11.2024.|
 |3.1|Modificirao sam "README.md"|Mislav Hlupić|15.11.2024.|
 |3.2|U devdocs dodao imena sekvencijskih dijagrama i dijagrama razreda|Jakov Vlahović|15.11.2024.|
+|3.3|U devdocs dodao foldere te dijagrame aktivnosti i stanja te njihove slike, na wiki nadopunio sastanke te dodao podnaslove za dinamičko ponašanje aplikacije|Mark Sarić|12.1.2025.|
