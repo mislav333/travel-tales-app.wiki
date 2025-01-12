@@ -61,3 +61,32 @@
 * Prisustvovali: K.Šagovac, F.Stankir, D.Budiselić, M.Hlupić, L.Haler, M.Sarić
 * Teme sastanka:
   * pregled napravljenog s asistentom i demonstratorom
+
+9. sastanak
+* Datum: 15. studenog 2024.
+* Prisustvovali: K.Šagovac, F.Stankir, J.Vlahović, M.Hlupić, L.Haler, M.Sarić
+* Teme sastanka:
+  * demonstracija inicijalne funkcionalnosti
+
+10. sastanak
+* Datum: 13. prosinca 2024.
+* Prisustvovali: K.Šagovac, F.Stankir, J.Vlahović, M.Hlupić, L.Haler, M.Sarić, D.Budiselić
+* Teme sastanka:
+  * pregled napravljenog s asistentom i demonstratorom te ostvareni bodovi
+
+11. sastanak
+* Datum: 14. prosinca 2024.
+* Prisustvovali: K.Šagovac, F.Stankir, J.Vlahović, M.Hlupić, L.Haler, M.Sarić, D.Budiselić
+* Teme sastanka:
+  * plan rada za dalje
+12. sastanak
+* Datum: 20. prosinca 2024.
+* Prisustvovali: K.Šagovac, F.Stankir, J.Vlahović, M.Hlupić, L.Haler, M.Sarić, D.Budiselić
+* Teme sastanka:
+  * pregled napravljenog s asistentom i demonstratorom 
+
+13. sastanak
+* Datum: 10 siječnja 2025.
+* Prisustvovali: K.Šagovac, F.Stankir, J.Vlahović, M.Hlupić, L.Haler, M.Sarić, D.Budiselić
+* Teme sastanka:
+  * pregled napravljenog s asistentom i demonstratorom 
