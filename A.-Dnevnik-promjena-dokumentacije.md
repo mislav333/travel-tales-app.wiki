@@ -34,3 +34,4 @@
 |3.2|U devdocs dodao imena sekvencijskih dijagrama i dijagrama razreda|Jakov Vlahović|15.11.2024.|
 |3.3|U devdocs dodao foldere te dijagrame aktivnosti i stanja te njihove slike, na wiki nadopunio sastanke te dodao podnaslove za dinamičko ponašanje aplikacije|Mark Sarić|12.1.2025.|
 |3.4|U devdocs dodao dijagrame aktivnosti i stanja za generiranje razglednice. Nadopunio sam "4. Arhitektura i dizajn sustava" slikama tih dijagrama i opisom|Jakov Vlahović|15.1.2025.|
+|3.5|U devdocs dodao UML dijagram komponenti te njegovu sliku stavio u Wiki dokumentaciju|Jakov Vlahović|16.1.2025|
