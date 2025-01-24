@@ -113,7 +113,7 @@
 |Dijagram obrazaca                 ||||6|||1|
 |Sekvencijski dijagrami            ||||4|||8|
 |Opis ostalih zahtjeva             |1|1|1|1||1|2|
-|Arhitektura i dizajn sustava      ||||6||6|2|
+|Arhitektura i dizajn sustava      |1|||6||6|2|
 |Baza podataka                     ||2|9|3||||
 |Dijagram razreda                  |||4||||9|
 |Dijagram stanja                   ||||3|||4|
@@ -126,7 +126,7 @@
 |Dnevnik sastajanja                ||||2||1|1|
 |Zaključak i budući rad            ||||2||||
 |Popis literature                  ||||0.5|||0.5|
-|FE dio aplikacije                 |97|50|||88|96||
+|FE dio aplikacije                 |96|50|||88|96||
 |BE dio aplikacije                 ||100|102|||||
 |Izrada baze podataka              ||8|9|||||
 |Spajanje s bazom podataka         ||7|9|||||
