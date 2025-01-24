@@ -106,29 +106,29 @@
 # Tablica aktivnosti
 |Aktivnost|D. Budiselić|L. Haler|M. Hlupić|M. Sarić|F. Stankir|K. Šagovac|J. Vlahović|
 |:-------:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|
-|Upravljanje projektom||||||||
-|Opis projektnog zadatka||||||||
-|Funkcionalni zahtjevi||||||||
-|Opis pojedinih obrazaca||||||||
-|Dijagram obrazaca||||||||
-|Sekvencijski dijagrami||||||||
-|Opis ostalih zahtjeva||||||||
-|Arhitektura i dizajn sustava||||||||
-|Baza podataka||||||||
-|Dijagram razreda||||||||
-|Dijagram stanja||||||||
-|Dijagram aktivnosti||||||||
-|Dijagram komponenti||||||||
-|Korištene tehnologije i alati||||||||
-|Ispitivanje programskog rješenja||||||||
-|Dijagram razmještaja||||||||
-|Upute za puštanje u pogon||||||||
-|Dnevnik sastajanja||||||||
-|Zaključak i budući rad||||||||
-|Popis literature||||||||
+|Upravljanje projektom             ||||||||
+|Opis projektnog zadatka           ||||||||
+|Funkcionalni zahtjevi             ||||||||
+|Opis pojedinih obrazaca           ||||||||
+|Dijagram obrazaca                 ||||||||
+|Sekvencijski dijagrami            ||||||||
+|Opis ostalih zahtjeva             ||||||||
+|Arhitektura i dizajn sustava      ||||||||
+|Baza podataka                     ||||||||
+|Dijagram razreda                  ||||||||
+|Dijagram stanja                   ||||||||
+|Dijagram aktivnosti               ||||||||
+|Dijagram komponenti               ||||||||
+|Korištene tehnologije i alati     ||||||||
+|Ispitivanje programskog rješenja  ||||||||
+|Dijagram razmještaja              ||||||||
+|Upute za puštanje u pogon         ||||||||
+|Dnevnik sastajanja                ||||||||
+|Zaključak i budući rad            ||||||||
+|Popis literature                  ||||||||
 |Dodatne stavke kako ste podijelili||||||||
-|FE dio aplikacije||||||||
-|BE dio aplikacije||||||||
-|Izrada baze podataka||||||||
-|Spajanje s bazom podataka||||||||
-|Izrada prezetacije||||||||
+|FE dio aplikacije                 ||||||||
+|BE dio aplikacije                 ||||||||
+|Izrada baze podataka              ||||||||
+|Spajanje s bazom podataka         ||||||||
+|Izrada prezetacije                ||||||||
