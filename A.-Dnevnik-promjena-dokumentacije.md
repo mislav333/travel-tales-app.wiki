@@ -41,3 +41,4 @@
 |4.2|U devdocs dodao testove sustava za recenzije te na wiki iste stavio, ažurirao sliku baze podataka te nadodao nove tablice|Mark Sarić|24.1.2025.|
 |4.3|Dodani opisi dijagrama aktivnosti, komponenti i razmještaja|Mark Sarić, Jakov Vlahović|24.1.2025.|
 |4.4|Napravljeni i opisani potpuni dijagrami razreda te dovršena 4. stranica Wiki-a|Jakov Vlahović|24.1.2025.|
+|4.5|Provedeno i opisano zadnje testiranje sustava, priložene sve potrebne datoteke|Jakov Vlahović|24.1.2025.|
