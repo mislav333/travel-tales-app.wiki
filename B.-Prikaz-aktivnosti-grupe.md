@@ -86,7 +86,19 @@
   * pregled napravljenog s asistentom i demonstratorom 
 
 13. sastanak
-* Datum: 10 siječnja 2025.
+* Datum: 10. siječnja 2025.
+* Prisustvovali: K.Šagovac, F.Stankir, J.Vlahović, M.Hlupić, L.Haler, M.Sarić, D.Budiselić
+* Teme sastanka:
+  * pregled napravljenog s asistentom i demonstratorom 
+
+14. sastanak
+* Datum: 17. siječnja 2025.
+* Prisustvovali: K.Šagovac, F.Stankir, J.Vlahović, M.Hlupić, L.Haler, M.Sarić, D.Budiselić
+* Teme sastanka:
+  * pregled napravljenog s asistentom i demonstratorom 
+
+15. sastanak
+* Datum: 24. siječnja 2025.
 * Prisustvovali: K.Šagovac, F.Stankir, J.Vlahović, M.Hlupić, L.Haler, M.Sarić, D.Budiselić
 * Teme sastanka:
   * pregled napravljenog s asistentom i demonstratorom 
