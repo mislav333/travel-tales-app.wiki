@@ -38,3 +38,4 @@
 |3.6|U devdocs dodao UML dijagram razmještaja instanci te njegovu sliku stavio na Wiki|Mark Sarić|22.1.2025.|
 |4.0|Proveli i napisali testiranje komponenti u "6. Ispitivanje programskog rješenja".|Mislav Hlupić, Jakov Vlahović|22.1.2025.|
 |4.1|Proveo jedno testiranje sustava. Napisao ga u "6. Ispitivanje programskog rješenja" te u devdocs dodao potrebne datoteke.|Jakov Vlahović|23.1.2025.|
+|4.2|U devdocs dodao testove sustava za recenzije te na wiki iste stavio, ažurirao sliku baze podataka te nadodao nove tablice|Mark Sarić|24.1.2025.|
