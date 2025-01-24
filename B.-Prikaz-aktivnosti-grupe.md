@@ -106,29 +106,33 @@
 # Tablica aktivnosti
 |Aktivnost|D. Budiselić|L. Haler|M. Hlupić|M. Sarić|F. Stankir|K. Šagovac|J. Vlahović|
 |:-------:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|
-|Upravljanje projektom             ||||||||
-|Opis projektnog zadatka           ||||||||
-|Funkcionalni zahtjevi             ||||||||
-|Opis pojedinih obrazaca           ||||||||
-|Dijagram obrazaca                 ||||||||
-|Sekvencijski dijagrami            ||||||||
-|Opis ostalih zahtjeva             ||||||||
-|Arhitektura i dizajn sustava      ||||||||
-|Baza podataka                     ||||||||
+|Upravljanje projektom             ||||4||||
+|Opis projektnog zadatka           ||||1||||
+|Funkcionalni zahtjevi             ||||1||||
+|Opis pojedinih obrazaca           ||||4||||
+|Dijagram obrazaca                 ||||4||||
+|Sekvencijski dijagrami            ||||3||||
+|Opis ostalih zahtjeva             ||||1||||
+|Arhitektura i dizajn sustava      ||||5||||
+|Baza podataka                     ||||3||||
 |Dijagram razreda                  ||||||||
-|Dijagram stanja                   ||||||||
-|Dijagram aktivnosti               ||||||||
+|Dijagram stanja                   ||||2||||
+|Dijagram aktivnosti               ||||2||||
 |Dijagram komponenti               ||||||||
-|Korištene tehnologije i alati     ||||||||
-|Ispitivanje programskog rješenja  ||||||||
-|Dijagram razmještaja              ||||||||
-|Upute za puštanje u pogon         ||||||||
-|Dnevnik sastajanja                ||||||||
-|Zaključak i budući rad            ||||||||
-|Popis literature                  ||||||||
+|Korištene tehnologije i alati     ||||1||||
+|Ispitivanje programskog rješenja  ||||3||||
+|Dijagram razmještaja              ||||2||||
+|Upute za puštanje u pogon         ||||0.5||||
+|Dnevnik sastajanja                ||||2||||
+|Zaključak i budući rad            ||||2||||
+|Popis literature                  ||||0.5||||
 |Dodatne stavke kako ste podijelili||||||||
 |FE dio aplikacije                 ||||||||
 |BE dio aplikacije                 ||||||||
 |Izrada baze podataka              ||||||||
 |Spajanje s bazom podataka         ||||||||
-|Izrada prezetacije                ||||||||
+|Izrada prezentacije               ||||||||
+
+# Ključni izazovi i rješenja
+
+Ključni izazovi su bili paralelno učenje i primjenjivanje naučenog, poput prvog deploy-a. Rješenja su bila upornost i rad.
