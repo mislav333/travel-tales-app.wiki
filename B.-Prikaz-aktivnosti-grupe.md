@@ -106,27 +106,26 @@
 # Tablica aktivnosti
 |Aktivnost|D. Budiselić|L. Haler|M. Hlupić|M. Sarić|F. Stankir|K. Šagovac|J. Vlahović|
 |:-------:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|
-|Upravljanje projektom             ||||4||||
-|Opis projektnog zadatka           ||||1||||
-|Funkcionalni zahtjevi             ||||1||||
+|Upravljanje projektom             ||||4|||4|
+|Opis projektnog zadatka           ||||1|||4|
+|Funkcionalni zahtjevi             ||||1|||4|
 |Opis pojedinih obrazaca           ||||4||||
-|Dijagram obrazaca                 ||||4||||
-|Sekvencijski dijagrami            ||||3||||
-|Opis ostalih zahtjeva             ||||1||||
-|Arhitektura i dizajn sustava      ||||5||||
+|Dijagram obrazaca                 ||||4|||1|
+|Sekvencijski dijagrami            ||||3|||8|
+|Opis ostalih zahtjeva             ||||1|||2|
+|Arhitektura i dizajn sustava      ||||5|||2|
 |Baza podataka                     ||||3||||
-|Dijagram razreda                  ||||||||
-|Dijagram stanja                   ||||2||||
-|Dijagram aktivnosti               ||||2||||
-|Dijagram komponenti               ||||||||
-|Korištene tehnologije i alati     ||||1||||
-|Ispitivanje programskog rješenja  ||||3||||
+|Dijagram razreda                  |||||||9|
+|Dijagram stanja                   ||||2|||4|
+|Dijagram aktivnosti               ||||2|||5|
+|Dijagram komponenti               |||||||10|
+|Korištene tehnologije i alati     ||||1|||1|
+|Ispitivanje programskog rješenja  ||||3|||6|
 |Dijagram razmještaja              ||||2||||
-|Upute za puštanje u pogon         ||||0.5||||
-|Dnevnik sastajanja                ||||2||||
+|Upute za puštanje u pogon         ||||0.5|||1|
+|Dnevnik sastajanja                ||||2|||1|
 |Zaključak i budući rad            ||||2||||
-|Popis literature                  ||||0.5||||
-|Dodatne stavke kako ste podijelili||||||||
+|Popis literature                  ||||0.5|||0.5|
 |FE dio aplikacije                 ||||||||
 |BE dio aplikacije                 ||||||||
 |Izrada baze podataka              ||||||||
