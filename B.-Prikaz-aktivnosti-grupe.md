@@ -106,27 +106,27 @@
 # Tablica aktivnosti
 |Aktivnost|D. Budiselić|L. Haler|M. Hlupić|M. Sarić|F. Stankir|K. Šagovac|J. Vlahović|
 |:-------:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|
-|Upravljanje projektom             |||5|4|||4|
-|Opis projektnog zadatka           |||2|2|||4|
-|Funkcionalni zahtjevi             |||1|2|||4|
+|Upravljanje projektom             |||5|4||8|4|
+|Opis projektnog zadatka           |||2|2||3|4|
+|Funkcionalni zahtjevi             |||1|2||2|4|
 |Opis pojedinih obrazaca           ||||5||||
 |Dijagram obrazaca                 ||||6|||1|
 |Sekvencijski dijagrami            ||||4|||8|
-|Opis ostalih zahtjeva             |||1|1|||2|
-|Arhitektura i dizajn sustava      ||||6|||2|
+|Opis ostalih zahtjeva             |||1|1||1|2|
+|Arhitektura i dizajn sustava      ||||6||6|2|
 |Baza podataka                     |||9|3||||
 |Dijagram razreda                  |||4||||9|
 |Dijagram stanja                   ||||3|||4|
 |Dijagram aktivnosti               ||||3|||5|
 |Dijagram komponenti               |||||||10|
-|Korištene tehnologije i alati     |||3|1|||1|
+|Korištene tehnologije i alati     |||3|1||3|1|
 |Ispitivanje programskog rješenja  |||1|4|||6|
 |Dijagram razmještaja              ||||2||||
 |Upute za puštanje u pogon         |||1|0.5|||1|
-|Dnevnik sastajanja                ||||2|||1|
+|Dnevnik sastajanja                ||||2||1|1|
 |Zaključak i budući rad            ||||2||||
 |Popis literature                  ||||0.5|||0.5|
-|FE dio aplikacije                 ||||||||
+|FE dio aplikacije                 ||||||96||
 |BE dio aplikacije                 |||102|||||
 |Izrada baze podataka              |||9|||||
 |Spajanje s bazom podataka         |||9|||||
