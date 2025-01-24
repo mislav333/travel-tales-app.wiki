@@ -126,11 +126,21 @@
 |Dnevnik sastajanja                ||||2||1|1|
 |Zaključak i budući rad            ||||2||||
 |Popis literature                  ||||0.5|||0.5|
-|FE dio aplikacije                 ||10|||88|96||
+|FE dio aplikacije                 ||50|||88|96||
 |BE dio aplikacije                 ||100|102|||||
 |Izrada baze podataka              ||8|9|||||
 |Spajanje s bazom podataka         ||7|9|||||
 |Izrada prezentacije               |||3|||||
+
+# Dijagram pregleda promjena
+![Commits over time](https://github.com/mislav333/travel-tales-app/blob/devdocs/DijagramPregledaPromjena/Commits%20over%20time.png)
+![D. Budiselić](https://github.com/mislav333/travel-tales-app/blob/devdocs/DijagramPregledaPromjena/dujebudiselic's%20Commits.png)
+![L. Haler](https://github.com/mislav333/travel-tales-app/blob/devdocs/DijagramPregledaPromjena/LHaler03's%20Commits.png)
+![M. Hlupić](https://github.com/mislav333/travel-tales-app/blob/devdocs/DijagramPregledaPromjena/mislav333's%20Commits.png)
+![M. Sarić](https://github.com/mislav333/travel-tales-app/blob/devdocs/DijagramPregledaPromjena/Mark-commit's%20Commits.png)
+![F. Stankir](https://github.com/mislav333/travel-tales-app/blob/devdocs/DijagramPregledaPromjena/fs55266's%20Commits.png)
+![K. Šagovac](https://github.com/mislav333/travel-tales-app/blob/devdocs/DijagramPregledaPromjena/KristijanSagovac's%20Commits.png)
+![J. Vlahović](https://github.com/mislav333/travel-tales-app/blob/devdocs/DijagramPregledaPromjena/JakovVlahovic's%20Commits.png)
 
 # Ključni izazovi i rješenja
 
